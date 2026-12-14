@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.medreminder",
+  "appName": "Medication Reminder",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
