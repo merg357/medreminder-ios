@@ -123,7 +123,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
     <div class="t">Medication Reminder</div>
     <div class="s">Your meds, on time, on this phone</div>
   </div>
-  <button id="prochip" data-act="go-more">PRO &middot; $0.99</button>
+  <button id="prochip" data-act="go-more">FULL EDITION</button>
 </header>
 <main>
   <!-- ============ HOME / LANDING ============ -->
@@ -160,17 +160,11 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       <p>Medication Reminder is a notebook with an alarm clock, not a service. You type in your medicines and the times on your prescription label, and the reminders, the log and the refill countdown all live on this phone. No account. No cloud. No ads. Nothing that can be taken away.</p>
     </div>
     <div class="strip"><strong>Reminders only.</strong> This app reminds you about the medicines and schedules you enter, exactly as you enter them. It does not check drug interactions and it never advises on doses. Follow your prescription, and talk to your clinician or pharmacist with questions.</div>
-    <div class="grid2">
-      <div class="card" style="margin-bottom:0">
-        <h3>Free</h3>
-        <div class="pill" style="margin:8px 0">FREE, FOREVER</div>
-        <p class="small" style="margin:6px 0">&#10003; Up to 3 medications<br>&#10003; Reminder notifications at your times<br>&#10003; Taken / skipped dose log<br>&#10003; Today&rsquo;s doses at a glance</p>
-      </div>
-      <div class="card" style="margin-bottom:0">
-        <h3>Pro</h3>
-        <div class="pill" style="margin:8px 0; background:var(--accent); color:var(--accent-ink)">$0.99 &middot; ONE TIME</div>
-        <p class="small" style="margin:6px 0">&#10003; Unlimited medications<br>&#10003; Refill tracking &amp; countdown<br>&#10003; History export (CSV &amp; PDF)<br>&#10003; Backup &amp; restore &mdash; a file you own</p>
-      </div>
+    <div class="card">
+      <h3>Everything is included</h3>
+      <div class="pill" style="margin:8px 0; background:var(--accent); color:var(--accent-ink)">FULL EDITION</div>
+      <p class="small" style="margin:6px 0">&#10003; Unlimited medications<br>&#10003; Reminder notifications at your times<br>&#10003; Taken / skipped dose log<br>&#10003; Today&rsquo;s doses at a glance<br>&#10003; Refill tracking &amp; countdown<br>&#10003; History export (CSV &amp; PDF)<br>&#10003; Backup &amp; restore &mdash; a file you own</p>
+      <p class="small muted" style="margin:6px 0">No in-app purchases, nothing held back.</p>
     </div>
     <div class="card">
       <h3>How to use Medication Reminder</h3>
@@ -179,8 +173,8 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
         <li>Add the times of day you take it and the days it applies to. Add another time if you take it more than once a day.</li>
         <li>Allow notifications when asked &mdash; that is how the reminder reaches you at dose time.</li>
         <li>When a reminder lands, take your medicine as prescribed, then tap <strong>Taken</strong> on the dose. Not taking it? Tap <strong>Skip</strong> so the log stays honest.</li>
-        <li>With Pro, enter how many you have left and the app counts down to your refill date.</li>
-        <li>Back up from More (Pro) whenever you like &mdash; the file is yours, and restoring it never needs an account or a subscription.</li>
+        <li>Enter how many you have left and the app counts down to your refill date.</li>
+        <li>Back up from More whenever you like &mdash; the file is yours, and restoring it never needs an account or a subscription.</li>
       </ol>
     </div>
     <p class="tiny muted" style="text-align:center; margin:18px 0 4px">Medication Reminder works fully offline &mdash; your medication list never leaves this phone through the app.</p>
@@ -216,20 +210,17 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
   <!-- ============ MORE ============ -->
   <section class="view" id="v-more">
     <div class="card">
-      <h3 id="prohead">Medication Reminder Pro</h3>
-      <p class="small" id="prodesc">One payment of $0.99. No subscription, no account, nothing recurring &mdash; the way the incumbents should have sold it.</p>
+      <h3 id="prohead">Medication Reminder — Full Edition</h3>
+      <p class="small" id="prodesc">Everything is included. No in-app purchases, nothing held back.</p>
       <div id="profeatures" class="small" style="margin:8px 0">
         &#10003; Unlimited medications<br>
         &#10003; Refill tracking with a run-out countdown<br>
         &#10003; Dose-history export &mdash; CSV and PDF<br>
         &#10003; Backup &amp; restore in a plain file you own
       </div>
-      <button class="btn block" id="buybtn" data-act="buy">Unlock Pro &middot; $0.99</button>
-      <button class="btn ghost block" id="restorebtn" data-act="restore-purchase" style="margin-top:8px">Restore purchase</button>
-      <p class="tiny muted" id="billingnote" style="margin-top:10px"></p>
     </div>
     <div class="card">
-      <h3>Export &amp; backup <span class="pill" style="margin-left:6px">PRO</span></h3>
+      <h3>Export &amp; backup</h3>
       <p class="small muted">Exports and backups are plain files you own &mdash; save them wherever you keep your records.</p>
       <button class="btn block" data-act="export-pdf">Dose history PDF</button>
       <button class="btn ghost block" data-act="export-csv" style="margin-top:8px">CSV of dose history</button>
@@ -248,7 +239,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
       <p class="small">Medication Reminder is a reminder and record-keeping tool. <strong>It does not check drug interactions, does not advise on doses, and is not a medical device.</strong> You enter your medicines and schedules exactly as prescribed; the app only reminds and records. Follow your prescription, and talk to your clinician or pharmacist with questions.</p>
       <div class="kv"><span>Appearance</span><button class="btn ghost" style="min-height:40px; padding:6px 14px" data-act="theme" id="themebtn">Dark</button></div>
       <div class="kv"><span>Medications stored</span><span class="num" id="more-count">0</span></div>
-      <div class="kv"><span>Pro status</span><span id="more-prostatus" class="small muted">Not active</span></div>
+      <div class="kv"><span>Edition</span><span id="more-prostatus" class="small muted">Full edition</span></div>
     </div>
     <div class="card">
       <h3>Erase</h3>
@@ -289,7 +280,7 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
     <button class="btn ghost small" data-act="time-add" style="margin-top:8px">Add another time</button>
     <label>Days</label>
     <div class="dayseg" id="f-days"></div>
-    <label for="f-supply">How many do you have left? <span style="text-transform:none; letter-spacing:0">(optional, Pro refill tracking)</span></label>
+    <label for="f-supply">How many do you have left? <span style="text-transform:none; letter-spacing:0">(optional, refill tracking)</span></label>
     <input id="f-supply" type="number" inputmode="numeric" min="0" max="10000" placeholder="e.g. 30">
     <p class="tiny muted" id="supply-note" style="margin-top:6px"></p>
     <label for="f-note">Note (optional)</label>
@@ -324,9 +315,8 @@ ol.howto{padding-left:22px} ol.howto li{margin:7px 0}
      {v:1, theme, meds:[{id,name,strength,form,times:['HH:MM'],days:[0/1 x7, Sun first],
                          supply:null|int, note, created}],
       log:[{id, medId, name, sched:ts, ts, status:'taken'|'skipped'}]}
-   Pro: localStorage 'medreminder_pro' === '1' + 'medreminder_pro_src'
-   ('purchase'). Set by the billing bridge after a real App Store
-   ownership check. */
+   Edition: FULL EDITION (2026-12-27) — $0.99 paid-upfront; everything is
+   included, isPro pinned true, no purchase/restore flow ships on iOS. */
 var LS='medreminder_v1', LSP='medreminder_pro', LSPS='medreminder_pro_src',
     LSA='medreminder_alarms';
 var FREE_MED_LIMIT=3, ALARM_BASE=5100;
@@ -351,7 +341,7 @@ function load(){
   return blankState();
 }
 function save(){try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}}
-function isPro(){try{return localStorage.getItem(LSP)==='1'}catch(e){return false}}
+function isPro(){return true}
 function proSrc(){try{return localStorage.getItem(LSPS)||''}catch(e){return ''}}
 function setPro(v,src){try{localStorage.setItem(LSP,v?'1':'0');if(v&&src)localStorage.setItem(LSPS,src)}catch(e){}}
 function $(id){return document.getElementById(id)}
@@ -448,7 +438,7 @@ function syncAlarms(){
 }
 window.__billing=null;
 window.__setInsets=function(t,b){try{var r=document.documentElement.style;r.setProperty('--sat',(t|0)+'px');r.setProperty('--sab',(b|0)+'px')}catch(e){}};
-window.__onBilling=function(json){try{window.__billing=JSON.parse(json);if(window.__billing.owned)setPro(true,'purchase');renderMore()}catch(e){}};
+window.__onBilling=function(){};
 window.__onNativeResume=function(){render();syncAlarms()};
 
 /* ---------------- navigation (BACK-NAV-STANDARD) ---------------- */
@@ -490,7 +480,7 @@ function askConfirm(title,body,yesLabel,cb){$('cf-title').textContent=title;$('c
 function render(){renderHome();renderMeds();renderDetail();renderLog();renderMore();
   document.querySelectorAll('#tabbar button').forEach(function(b){b.classList.toggle('on',b.dataset.tab===(subView?parentView:curView))});
   $('fab').classList.toggle('on',(subView?parentView:curView)==='home'||(subView?parentView:curView)==='meds');
-  var chip=$('prochip'); if(isPro()){chip.textContent='PRO · OWNED';chip.classList.add('owned')}else{chip.textContent='PRO · $0.99';chip.classList.remove('owned')}
+  var chip=$('prochip'); chip.textContent='FULL EDITION';chip.classList.add('owned')
   document.documentElement.dataset.theme=S.theme||'dark';
 }
 function doseState(d, now){
@@ -531,9 +521,7 @@ function renderHome(){
 function renderMeds(){
   var now=Date.now();
   $('medsempty').style.display=S.meds.length?'none':'';
-  $('medslimit').textContent=isPro()?'':(S.meds.length>=FREE_MED_LIMIT
-    ?'Free covers '+FREE_MED_LIMIT+' medications — Pro removes the limit for $0.99, once.'
-    :'Free: '+S.meds.length+' of '+FREE_MED_LIMIT+' medications used.');
+  $('medslimit').textContent=S.meds.length+' medication'+(S.meds.length===1?'':'s')+' — no limit, everything is included.';
   var ordered=S.meds.slice().sort(function(a,b){return a.created-b.created});
   $('medlist').innerHTML=ordered.map(function(m){
     var t=nextDose(m,now);
@@ -568,10 +556,6 @@ function renderDetail(){
       +'<p class="tiny muted" style="margin:10px 0 0">Estimate from the count you entered and your scheduled times. Taking a dose does not change the count — update it when you refill or recount.</p>';}
     else{html+='<p class="small muted" style="margin:8px 0 0">No count entered for this medication. Edit it and add how many you have left, and the countdown starts.</p>';}
     html+='</div>';
-  } else {
-    html+='<div class="card"><div class="lock"><p style="margin:0 0 8px"><strong>Refill tracking is Pro</strong></p>'
-      +'<p class="small muted" style="margin:0 0 10px">Enter how many you have left and see the run-out countdown — $0.99, one time.</p>'
-      +'<button class="btn" data-act="go-more">See Pro</button></div></div>';
   }
   html+='<div class="card"><h3>Recent doses</h3>';
   if(recent.length){html+=recent.map(function(e){
@@ -598,24 +582,12 @@ function renderLog(){
 function renderMore(){
   $('more-count').textContent=S.meds.length;
   $('themebtn').textContent=(S.theme==='light')?'Light':'Dark';
-  $('more-prostatus').textContent=isPro()?'Active — purchased':'Not active';
+  $('more-prostatus').textContent='Full edition — everything included';
   var ns=notifStatus();
   $('more-notif').textContent=ns==='granted'?'On':(ns==='denied'?'Off':'Not yet allowed');
   $('notifbtn').style.display=ns==='granted'?'none':'';
-  var bn=$('buybtn');
-  if(isPro()){bn.textContent='Pro owned — thank you.';bn.disabled=true;$('restorebtn').style.display='none';
-    $('prodesc').textContent='Pro is active on this device — unlimited medications, refill tracking, CSV & PDF export, backup and restore are all yours, forever.'}
-  else{bn.disabled=false;$('restorebtn').style.display='';
-    var b=window.__billing;
-    bn.textContent=(b&&b.status==='ready'&&b.price)?('Unlock Pro · '+b.price):'Unlock Pro · $0.99'}
-  billingNote();
+  $('prodesc').textContent='Everything is included — unlimited medications, refill tracking, CSV & PDF export, backup and restore. No in-app purchases, nothing held back.';
 }
-function billingNote(){var b=window.__billing,el=$('billingnote');if(!el)return;
-  if(isPro()){el.textContent='Pro is active on this device.';return}
-  if(!b){el.textContent='';return}
-  if(b.status==='unavailable'){el.textContent="The App Store isn't reachable on this device, so checkout is unavailable here. On your phone, this button checks out through the App Store."}
-  else if(b.status==='ready'){el.textContent='Checkout runs through the App Store on this device.'}
-  else{el.textContent=''}}
 
 /* ---------------- dose actions ---------------- */
 function markDose(medId, sched, status){
@@ -642,10 +614,6 @@ function renderDaySeg(){
     return '<button type="button" data-day="'+i+'" class="'+(editDays[i]?'on':'')+'">'+l+'</button>'}).join('');
 }
 function openEdit(m){
-  if(!m&&!isPro()&&S.meds.length>=FREE_MED_LIMIT){
-    toast('Free covers '+FREE_MED_LIMIT+' medications — Pro removes the limit');
-    go('more'); return;
-  }
   curEdit=m?m.id:null;
   $('edit-title').textContent=m?'Edit medication':'Add a medication';
   $('edit-delete').style.display=m?'':'none';
@@ -656,9 +624,8 @@ function openEdit(m){
   editTimes=m?m.times.slice():['08:00'];
   editDays=m?m.days.slice():[1,1,1,1,1,1,1];
   $('f-supply').value=(m&&m.supply!=null)?m.supply:'';
-  $('f-supply').disabled=!isPro();
-  $('supply-note').textContent=isPro()?'Refill tracking counts down from this number at your scheduled rate.'
-    :'Refill tracking is part of Pro — the count field unlocks with it.';
+  $('f-supply').disabled=false;
+  $('supply-note').textContent='Refill tracking counts down from this number at your scheduled rate.';
   $('f-note').value=m?(m.note||''):'';
   renderTimeRows(); renderDaySeg();
   $('sheet-edit').classList.add('on'); syncSubNative();
@@ -672,19 +639,15 @@ function collectTimes(){
   return out.sort();
 }
 function saveMed(){
-  if(!curEdit&&!isPro()&&S.meds.length>=FREE_MED_LIMIT){
-    editError('Free covers '+FREE_MED_LIMIT+' medications — Pro removes the limit.'); return}
   var name=$('f-name').value.trim().slice(0,60);
   if(!name)return editError('Enter the medicine name exactly as it appears on your label.');
   var times=collectTimes();
   if(!times.length)return editError('Add at least one dose time.');
   if(!editDays.some(function(d){return d===1}))return editError('Pick at least one day.');
   var supply=null;
-  if(isPro()){
-    var sv=$('f-supply').value.trim();
-    if(sv!==''){var n=parseInt(sv,10); if(!(n>=0&&n<=10000))return editError('The count left should be a whole number from 0 to 10,000 — or leave it blank.');
-      supply=n}
-  } else if(curEdit){var old=medById(curEdit); supply=old?old.supply:null}
+  var sv=$('f-supply').value.trim();
+  if(sv!==''){var n=parseInt(sv,10); if(!(n>=0&&n<=10000))return editError('The count left should be a whole number from 0 to 10,000 — or leave it blank.');
+    supply=n}
   var strength=$('f-strength').value.trim().slice(0,30);
   var form=$('f-form').value; if(FORMS.indexOf(form)<0)form='Other';
   var note=$('f-note').value.trim().slice(0,300);
@@ -818,13 +781,11 @@ document.addEventListener('click',function(e){
   else if(act==='dose-skip')markDose(el.dataset.med, +el.dataset.sched, 'skipped');
   else if(act==='dose-undo')undoDose(el.dataset.med, +el.dataset.sched);
   else if(act==='log-del'){var id=el.dataset.id;askConfirm('Remove this log entry?','The dose goes back to unmarked. This cannot be undone.','Remove entry',function(){S.log=S.log.filter(function(x){return x.id!==id});save();render();toast('Entry removed')})}
-  else if(act==='buy'){if(window.BillingBridge)BillingBridge.buy()}
-  else if(act==='restore-purchase'){if(window.BillingBridge)BillingBridge.restore()}
   else if(act==='notif-enable'){var b=nb(); if(b&&b.requestNotifs)b.requestNotifs(); setTimeout(render,600)}
-  else if(act==='export-pdf'){if(!isPro()){toast('The PDF export is Pro');return} if(!S.log.length){toast('Log a dose first');return} download('medreminder-history.pdf',new Blob([buildPdf()],{type:'application/pdf'})); toast('PDF ready to save')}
-  else if(act==='export-csv'){if(!isPro()){toast('CSV export is Pro');return} if(!S.log.length){toast('Log a dose first');return} download('medreminder-history.csv',new Blob([buildCsv()],{type:'text/csv'})); toast('CSV ready to save')}
-  else if(act==='backup'){if(!isPro()){toast('Backup is Pro');return} doBackup()}
-  else if(act==='restore-open'){if(!isPro()){toast('Restore is Pro');return} $('restorefile').click()}
+  else if(act==='export-pdf'){if(!isPro()){toast('PDF export unavailable');return} if(!S.log.length){toast('Log a dose first');return} download('medreminder-history.pdf',new Blob([buildPdf()],{type:'application/pdf'})); toast('PDF ready to save')}
+  else if(act==='export-csv'){if(!isPro()){toast('CSV export unavailable');return} if(!S.log.length){toast('Log a dose first');return} download('medreminder-history.csv',new Blob([buildCsv()],{type:'text/csv'})); toast('CSV ready to save')}
+  else if(act==='backup'){if(!isPro()){toast('Backup unavailable');return} doBackup()}
+  else if(act==='restore-open'){if(!isPro()){toast('Restore unavailable');return} $('restorefile').click()}
   else if(act==='theme'){S.theme=(S.theme==='light')?'dark':'light';save();render()}
   else if(act==='cf-yes'){var cb=cfCb;cfCb=null;closeSheets();if(cb)cb()}
   else if(act==='cf-no'){$('sheet-confirm').classList.remove('on');cfCb=null;syncSubNative()}
